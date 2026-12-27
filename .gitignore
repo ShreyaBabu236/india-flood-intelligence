@@ -1,0 +1,9 @@
+weather/
+discharge/
+__pycache__/
+*.pyc
+.venv/
+flood_events.csv
+District_FloodedArea.csv
+districts.geojson
+labels.csv
