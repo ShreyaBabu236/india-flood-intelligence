@@ -36,7 +36,7 @@ FRIENDLY = {
 # ---------------- data ----------------
 @st.cache_data
 def load():
-    p = pd.read_csv("preds_2016.csv.gz", parse_dates=["date"])
+    p = pd.read_csv("preds_2016.csv", parse_dates=["date"])
     h = pd.read_csv("hotspots.csv")
     keep = [c for c in ["district", "lat", "lon"] if c in h.columns]
     p = p.merge(h[keep], on="district", how="left").dropna(subset=["lat", "lon"])
